@@ -343,8 +343,9 @@ passende Angaben ein und passe die Anzeige in `rechtliches.js` an. Prüfe insbes
 Speicherung und etwaige weitere Dienste; lass offene Rechtsfragen bei Bedarf fachlich prüfen.
 Die Vorlage enthält keine fertige Datenschutzerklärung für fremde Veröffentlichungen.
 
-Zwei Regeln halten die App überall lauffähig: Adressen sind einfache Namen (`#training`, `#fach-deutsch`),
-und es gibt keine Browser-Dialoge (`alert`, `confirm`); Rückfragen laufen auf der Seite selbst.
+Zwei Regeln halten die App überall lauffähig: App-Ansichten nutzen einfache Adressen (`#training`,
+`#fach-deutsch`), und es gibt keine Browser-Dialoge (`alert`, `confirm`); Rückfragen laufen auf der
+Seite selbst. Die Rechtshinweise stehen in einer eigenen HTML-Datei.
 
 ## Datenschutz
 
