@@ -336,6 +336,13 @@ unter `https://<name>.github.io/<repository>/` erreichbar, auch am Handy.
 Achtung: Dann sind **alle Fragen öffentlich lesbar**. Für private Inhalte das Repository privat lassen
 und die App nur lokal öffnen (oder einen Hoster mit Passwortschutz verwenden).
 
+**Eigene Kopie veröffentlichen:** Du bist für deine eigene Veröffentlichung verantwortlich. Die
+Impressums- und Datenschutzhinweise der öffentlichen Vorlage von Fabian Martin gelten nicht automatisch
+für deine Kopie. Trage in `rechtliches.html` eigene, für dein Land, deine Nutzung und deinen Hoster
+passende Angaben ein und passe die Anzeige in `rechtliches.js` an. Prüfe insbesondere Hosting,
+Speicherung und etwaige weitere Dienste; lass offene Rechtsfragen bei Bedarf fachlich prüfen.
+Die Vorlage enthält keine fertige Datenschutzerklärung für fremde Veröffentlichungen.
+
 Zwei Regeln halten die App überall lauffähig: Adressen sind einfache Namen (`#training`, `#fach-deutsch`),
 und es gibt keine Browser-Dialoge (`alert`, `confirm`); Rückfragen laufen auf der Seite selbst.
 
