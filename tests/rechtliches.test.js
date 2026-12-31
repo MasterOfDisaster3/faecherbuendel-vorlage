@@ -25,6 +25,14 @@ const root = path.resolve(__dirname, '..');
     assert.strictEqual(await page.locator('#vorlage').isVisible(), false);
     assert.strictEqual(await page.getByRole('link', { name: 'Impressum von Fabian Martin' }).getAttribute('href'), 'https://fabian-martin.at/impressum/');
     await assertVisible(page, 'Datenschutz');
+    // Die Anfrage verlangt GitHubs Aufbewahrungskriterien und Rechte im sichtbaren Hinweis.
+    const privacy = await page.locator('#fabian').innerText();
+    for (const expected of ['31. Dezember 2026', 'IP-Adresse', 'Sicherheitszwecken',
+      'keine feste Speicherfrist', 'Zweck der Erhebung und rechtlichen Pflichten',
+      'USA', 'Standardvertragsklauseln', 'lokalen Speicher deines Browsers',
+      'Auskunft, Berichtigung, Löschung']) {
+      assert(privacy.includes(expected), `Datenschutzhinweis fehlt: ${expected}`);
+    }
     await page.getByRole('link', { name: 'Zurück zum Fächerbündel' }).count().then(n => assert.strictEqual(n, 1));
     console.log('Rechtliches: lokale Kopie und öffentliche Vorlage geprüft.');
   } finally { await browser.close(); }
